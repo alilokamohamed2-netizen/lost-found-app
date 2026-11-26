@@ -1,0 +1,25 @@
+* { box-sizing: border-box; font-family: Tahoma, Arial, sans-serif; margin: 0; padding: 0; }
+body { background: #f3f5f9; color: #222; padding-bottom: 75px; }
+.app-header { background: #1e3a8a; color: #fff; text-align: center; padding: 18px 12px; border-bottom-left-radius: 18px; border-bottom-right-radius: 18px; }
+.app-header h1 { font-size: 22px; margin-bottom: 4px; }
+.app-header p { font-size: 13px; opacity: 0.9; }
+.container { max-width: 500px; margin: 15px auto; padding: 0 14px; }
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.filters { display: flex; gap: 8px; margin-bottom: 14px; }
+input, select, textarea { width: 100%; padding: 11px; margin: 6px 0 12px; border: 1px solid #cbd5e1; border-radius: 10px; font-size: 14px; background: #fff; }
+.btn-primary { width: 100%; background: #2563eb; color: #fff; border: none; padding: 13px; border-radius: 10px; font-size: 16px; font-weight: bold; cursor: pointer; }
+.card { background: #fff; padding: 14px; border-radius: 12px; margin-bottom: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); border-right: 5px solid #2563eb; }
+.card.lost { border-right-color: #dc2626; }
+.card.found { border-right-color: #16a34a; }
+.badge { display: inline-block; padding: 3px 9px; border-radius: 20px; font-size: 12px; font-weight: bold; margin-bottom: 6px; }
+.badge.lost { background: #fee2e2; color: #dc2626; }
+.badge.found { background: #dcfce7; color: #16a34a; }
+.card h3 { font-size: 17px; margin-bottom: 5px; }
+.card p { font-size: 13px; color: #475569; margin-bottom: 4px; }
+.call-btn { display: inline-block; margin-top: 8px; background: #0f172a; color: #fff; text-decoration: none; padding: 7px 14px; border-radius: 8px; font-size: 13px; }
+.qr-box { background: #fff; padding: 20px; border-radius: 14px; text-align: center; margin-top: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+#qrcode { display: flex; justify-content: center; margin: 15px 0; }
+.bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; display: flex; border-top: 1px solid #e2e8f0; height: 62px; }
+.nav-btn { flex: 1; border: none; background: none; font-size: 14px; font-weight: bold; color: #64748b; cursor: pointer; }
+.nav-btn.active { color: #2563eb; border-top: 3px solid #2563eb; }
